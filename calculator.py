@@ -1,3 +1,4 @@
+#My First GitHub edit
 def calculator(x, y, operator):
     """Simple Calculator"""
     if operator == "+":
@@ -31,7 +32,7 @@ print("=" * 40)
 print("WELCOME TO THE CALCULATOR!".center(40))
 print("=" * 40)
 
-#user info
+#User info
 user_name = input("Enter Your Name: ")
 print(f"Your Name: {user_name}")
 user_age = input("Enter Your Age: ")
@@ -39,7 +40,7 @@ print(f"Age: {user_age} years old")
 
 valid_operator = ["+", "-", "*", "/", "**", "%", "//"]
 
-#starting the operation
+#Starting the operation
 while True:
     try:
         x = float(input("Enter first number: "))
@@ -48,7 +49,7 @@ while True:
         print("Please enter valid numbers")
         continue
 
-    #checking for valid operator
+    #Checking for valid operator
     while True:
         operator = input(f"Choose operator: {', '.join(valid_operator)}: ").strip()
         if operator in valid_operator:
@@ -65,7 +66,7 @@ while True:
     else:
         print(f"Result: {x:.2f} {operator} {y:.2f} = {result:.2f}")
 
-    #asking if user wish to continue with calculator
+    #Asking if user wish to continue with calculator
     while True:
         continue_calc = input("Do you want to make another operation? (y/n): ").strip().lower()
         if continue_calc in ["y", "yes"]:
